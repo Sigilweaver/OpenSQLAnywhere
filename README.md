@@ -14,6 +14,8 @@ The current implementation targets SA17 (build 2182, 2015 release).
 The goal is to make it possible to read an SQL Anywhere database
 file without the SAP server being present or installed.
 
+If OpenSQLAnywhere is useful to you, starring the repo helps other people find it.
+
 OpenSQLAnywhere is clean-room: it is derived from observation of the
 on-disk bytes of SQL Anywhere files and from SAP's own public
 documentation. It ships with no SAP code or binaries.
